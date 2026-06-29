@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td,
+        th {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .skills td {
+            width: 25%;
+        }
+
+        footer {
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1 class="text">Welcome To My Website</h1>
+        <div class="box">
+
+            <h2 class="text">My Profile</h2>
+            <table>
+                <tr>
+                    <td rowspan="4">
+                        <img src="Bogi.jpg" class="profile-img">
+                    </td>
+                    <td class="text">ชื่อ-นามสกุล</td>
+                    <td class="text">Kamolvich Wannawong</td>
+                </tr>
+                <tr>
+                    <td class="text">ตำแหน่ง</td>
+                    <td class="text">Student</td>
+                </tr>
+                <tr>
+                    <td class="text">สาขาวิชา</td>
+                    <td class="text">DIT</td>
+                </tr>
+                <tr>
+                    <td class="text">สถานศึกษา</td>
+                    <td class="text">PIM</td>
+                </tr>
+            </table>
+            <h2 class="text">My Favorite</h2>
+            <ul>
+                <li class="text-star">พิซซ่า</li>
+                <li class="text-star">มันเผาญี่ปุ่น</li>
+                <li class="text-star">น้ำมะพร้าว</li>
+            </ul>
+            <h2 class="text">Experience</h2>
+            <table>
+                <tr>
+                    <th class="text">Year</th>
+                    <th class="text">Work Place</th>
+                </tr>
+                <tr>
+                    <td class="text">2023-2024</td>
+                    <td class="text">ทำงานเพจ</td>
+                </tr>
+                <tr>
+                    <td class="text">2026</td>
+                    <td class="text">ทำงานเซเว่น</td>
+                </tr>
+            </table>
+
+            <h2 class="text">Skills</h2>
+            <table class="skills">
+                <tr>
+                    <table class="skills">
+                        <tr>
+                            <td class="text">HTML</td>
+                            <td class="text-star">⭐⭐⭐</td>
+                            <td class="text">CSS</td>
+                            <td class="text-star">⭐⭐</td>
+                        </tr>
+                        <tr>
+                            <td class="text">Java</td>
+                            <td class="text-star">⭐⭐⭐⭐</td>
+                            <td class="text">SQL</td>
+                            <td class="text-star">⭐</td>
+                        </tr>
+                    </table>
+
+            </table>
+
+            <h2 class="text">About Me</h2>
+            <p class="text">
+                ชอบนอนเป็นชีวิตจิตใจ
+            </p>
+        </div>
+    </div>
+    <footer>
+        <hr style="margin: 20px 0;">
+        <button class="footers" onclick="goGitHub()">My GitHub</button>
+        <button class="footers" onclick="goPage()">Contact Me</button>
+        <p class="text">© 2026 Kamolvich Wannawong. All rights reserved.</p>
+        <script>
+            function goPage() {
+                window.location.href = "contact.html";
+            }
+            function goGitHub() {
+                window.location.href = "https://github.com/";
+            }
+        </script>
+    </footer>
+
+</body>
+
+</html>

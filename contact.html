@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to My Website - Contact</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="text">My Contact</h1>
+
+        <img src="wiggle-swaying.gif" class="top-img">
+
+        <div class="box">
+            <h3 class="text">ช่องทางการติดต่อข้างล่าง</h3>
+            <p class="text">IG : ikob._.w</p>
+            <p class="text">Line : meowmeowcutemakjub</p>
+            <p class="text">รหัสนศ. : 6840010163</p>
+
+            <div class="buttons">
+                <button class="my-button" onclick="goPage()">ไปที่หน้าหลัก</button>
+
+                <button class="dontleavemealone" onclick="clickButton()">
+                    Leave my page
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        function goPage() {
+            window.location.href = "index.html";
+        }
+
+        let count = 0;
+
+        const texts = [
+            "กดทำไม","ไม่ให้ออก","ก็บอกว่าไม่ให้ออก","ยังไม่หยุดอีก",
+            ">:C","เริ่มโกรธละ","กดไปก็เหมือนเดิม","เลิกเถอะ",
+            "อืมมม","เตือนแล้วนะ","เอาจริงละนะ","หายไปเลย"
+        ];
+
+        const colors = [
+            "#fde0dc","#f9bdbb","#f69988","#f36c60",
+            "#e84e40","#e51c23","#dd191d","#d01716",
+            "#c41411","#b0120a","#616161","#212121"
+        ];
+
+        function clickButton() {
+            const btn = document.querySelector(".dontleavemealone");
+
+            if (count >= texts.length) {
+                btn.style.display = "none";
+                return;
+            }
+
+            btn.innerText = texts[count];
+            btn.style.backgroundColor = colors[count];
+
+            btn.style.transform = `scale(${1 + count * 0.1})`;
+
+            count++;
+        }
+    </script>
+</body>
+</html>

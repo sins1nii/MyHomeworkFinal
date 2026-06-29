@@ -1,0 +1,117 @@
+body {
+    margin: 0;
+    background: black;
+}
+
+/* layout */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+}
+
+/* รูป */
+.bogi {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+}
+
+.top-img {
+    width: 200px;
+}
+
+/* กล่อง */
+.box {
+    width: 600px;
+    border: 2px solid white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* text */
+.text {
+    color: white;
+}
+
+ol {
+    color: white;
+}
+
+.profile-table,
+.skill-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    margin-top: 10px;
+}
+
+.profile-table td,
+.skill-table td,
+.skill-table th {
+    border: 1px solid white;
+    padding: 10px;
+}
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.my-button,
+.dontleavemealone {
+    padding: 10px 20px;
+    border: 2px solid white;
+    background: black;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.my-button:hover,
+.dontleavemealone:hover {
+    background: white;
+    color: black;
+    transform: translateY(-5px);
+}
+
+.link-btn {
+    display: inline-block;
+    margin-top: 20px;
+    color: white;
+    border: 1px solid white;
+    padding: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.link-btn:hover {
+    background: white;
+    color: black;
+    transform: translateY(-5px);
+}
+.skills {
+    border: 2px dashed brown;
+    padding: 10px;
+}
+.footers {
+    padding: 10px 20px;
+    border: 2px solid white;
+    background: black;
+    color: rgb(43, 39, 255);
+    cursor: pointer;
+    transition: 0.3s;
+    text-decoration: underline;
+}
+.footers:hover {
+    background: rgb(255, 255, 255);
+    color: rgb(68, 0, 255);
+    transform: translateY(-5px);
+}
+.text-star {
+    color: rgb(255, 255, 255);
+    text-align: left;
+}
